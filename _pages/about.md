@@ -38,6 +38,7 @@ I am interested in developing a **Predictive Brain** framework through a **Primi
 # 🔥 News
 
 <div class="news-scroll" markdown="1">
+- *2026.11*: Received the Outstanding Paper Award of ACM MM 2026 🎉!
 - *2026.10*: One paper is submitted to IEEE TAFFC 2026.
 - *2026.09*: One paper is accepted by IEEE TCSS 2026 🎉!
 - *2026.08*: One paper is accepted by EMNLP 2026 Main Conference 🎉!
@@ -373,6 +374,7 @@ NTIRE 2025 T2I Quality Assessment Challenge Participants, including **Xuecheng W
 
 # 🏆 Awards
 
+- 2026 ACM MM **Outstanding Paper Award**.
 - **First Prize**, Xi'an Jiaotong University 37th "Tengfei Cup" Innovation and Entrepreneurship Competition, 2026.
 - 2025 Intelligent Computing **Best Paper Award**.
 - **Best Paper Honorable Mention Award** for SVC Workshop @ ACM MM 2025.
