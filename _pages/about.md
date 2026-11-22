@@ -38,6 +38,7 @@ I am interested in developing a **Predictive Brain** framework through a **Primi
 # 🔥 News
 
 <div class="news-scroll" markdown="1">
+- *2026.11*: One paper is accepted by PR 2026 🎉!
 - *2026.11*: Received the Outstanding Paper Award of ACM MM 2026 🎉!
 - *2026.10*: One paper is submitted to IEEE TAFFC 2026.
 - *2026.09*: One paper is accepted by IEEE TCSS 2026 🎉!
